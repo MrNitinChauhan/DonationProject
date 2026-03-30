@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm Earthy Palette */
+  --color-cream:         hsl(33, 50%, 92%);
+  --color-cream-dark:    hsl(33, 40%, 85%);
+  --color-brown-900:     hsl(25, 70%, 18%);
+  --color-brown-700:     hsl(25, 65%, 28%);
+  --color-brown-500:     hsl(25, 60%, 40%);
+  --color-orange-600:    hsl(25, 90%, 45%);
+  --color-orange-500:    hsl(25, 95%, 50%);
+  --color-orange-400:    hsl(30, 95%, 55%);
+  --color-amber-300:     hsl(40, 90%, 60%);
+
+  /* Typography */
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body:    "Outfit", system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-card:  0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg:    0 8px 40px rgba(0, 0, 0, 0.12);
+  --shadow-glow:  0 0 30px rgba(200, 120, 40, 0.25);
+
+  /* Animations */
+  --animate-fade-up: fadeUp 0.8s ease-out forwards;
+  --animate-float: float 4s ease-in-out infinite;
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(-10px); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body bg-cream text-brown-900 leading-relaxed;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-linear-to-br from-orange-600 to-orange-400 text-white font-semibold py-3 px-8 rounded-full shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  .btn-outline {
+    @apply border-2 border-orange-600 text-orange-600 font-semibold py-3 px-8 rounded-full transition-all duration-300 hover:bg-orange-600 hover:text-white hover:-translate-y-1;
+  }
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-xl border border-white/40 shadow-card;
+  }
+}
