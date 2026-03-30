@@ -7,7 +7,7 @@ const Donate = () => {
       <div className="container mx-auto px-6 max-w-4xl">
         <div className="glass-card p-12 rounded-[3rem] text-center border-orange-500/20">
           <span className="section-tag mb-6">Donate Now</span>
-          <h2 className="font-heading text-4xl font-bold mb-6 text-brown-900">Help Save a Child's Life</h2>
+          <h2 className="font-heading text-4xl font-bold mb-6 text-brown-900">Please Help, Save a Child's Life</h2>
           <p className="text-brown-500 mb-12 max-w-xl mx-auto">
             Scan the QR code below to make a secure donation via Google Pay and directly contribute to saving a child from malnutrition.
           </p>
