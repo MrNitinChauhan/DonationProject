@@ -1,4 +1,7 @@
 import React from 'react';
+import MarasmusImg from '../assets/Marasmus.jpeg';
+import MalnutritionImg from '../assets/malnutrition.jpeg';
+import AidImg from '../assets/aid.jpeg';
 
 const Impact = () => {
   return (
@@ -13,7 +16,7 @@ const Impact = () => {
           {/* Main Large Card */}
           <div className="md:col-span-6 relative group overflow-hidden rounded-3xl shadow-xl h-[600px]">
              <img 
-               src="/impact-malnutrition.png" 
+               src={MalnutritionImg} 
                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" 
                alt="Malnutrition & Kwashiorkor" 
              />
@@ -32,7 +35,7 @@ const Impact = () => {
           <div className="md:col-span-6 flex flex-col gap-8">
             <div className="relative group overflow-hidden rounded-3xl shadow-xl h-[285px]">
                <img 
-                 src="/impact-aid.png" 
+                 src={AidImg} 
                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" 
                  alt="Humanitarian Aid" 
                />
@@ -47,19 +50,21 @@ const Impact = () => {
                </div>
             </div>
 
-            <div className="relative group overflow-hidden rounded-3xl shadow-xl h-[285px] bg-brown-900 flex items-center px-10">
-               <div className="space-y-4">
+            <div className="relative group overflow-hidden rounded-3xl shadow-xl h-[285px]">
+               <img 
+                 src={MarasmusImg} 
+                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                 alt="Marasmus" 
+               />
+               <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/30 to-transparent"></div>
+               <div className="absolute bottom-0 p-8">
                  <h3 className="text-orange-400 font-bold text-xs tracking-widest uppercase mb-2">
-                   Our Urgent Need
+                   Marasmus
                  </h3>
-                 <p className="text-white text-2xl font-heading font-bold italic">
-                   "To see a child smile after being given hope is the greatest gift one can give."
+                 <p className="text-white font-medium text-sm leading-snug">
+                   Marasmus is a severe form of protein-energy malnutrition where a child's body wastes away due to extreme lack of calories and nutrients. Affected children suffer extreme weight loss, muscle wasting, and persistent hunger, and face a high risk of life-threatening infections.
                  </p>
-                 <div className="text-cream/60 italic text-sm">
-                   — Field Director, Save Lives
-                 </div>
                </div>
-               <div className="absolute -top-10 -right-10 w-32 h-32 bg-orange-600/20 rounded-full blur-3xl"></div>
             </div>
           </div>
         </div>
