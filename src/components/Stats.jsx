@@ -15,7 +15,7 @@ const Stats = () => {
 
        <div className="container mx-auto px-6 relative z-10">
          <div className="text-center mb-16 underline-offset-8 decoration-orange-500 decoration-2">
-            <span className="section-tag bg-orange-600/20 text-orange-400 border border-orange-600/30">Be the Change</span>
+            <span className="section-tag bg-orange-600/20 text-orange-400 border border-orange-600/30">Be The Change</span>
             <h2 className="font-heading text-4xl font-bold text-white mb-6">Your Kindness Saves Lives</h2>
             <p className="text-cream/70 max-w-2xl mx-auto leading-relaxed">
               Your small act of kindness can save a child's life — together, we have the power to end preventable suffering. Join thousands of compassionate donors today.
